@@ -58,7 +58,45 @@
    "cote_close": 1.83,
    "clv": 0.0437,
    "pl": 0
+  },
+  {
+   "id": 4,
+   "sport": "nhl",
+   "date": "2026-06-15",
+   "event_id": 1,
+   "match": "Vegas Golden Knights gagne (Carolina Hurricanes @ Vegas Golden Knights)",
+   "market": "Moneyline",
+   "sel": "Vegas Golden Knights",
+   "cote": 2.48,
+   "p": 0.4298,
+   "edge": 0.0658,
+   "stake": 1.17,
+   "status": "pending",
+   "placed": "2026-12-21",
+   "line_open": 2.48,
+   "cote_close": null,
+   "clv": null,
+   "pl": 0
+  },
+  {
+   "id": 5,
+   "sport": "nhl",
+   "date": "2026-06-15",
+   "event_id": 1,
+   "match": "Under 6.5 buts (Carolina Hurricanes @ Vegas Golden Knights)",
+   "market": "Total",
+   "sel": "Under 6.5",
+   "cote": 1.87,
+   "p": 0.5584,
+   "edge": 0.0441,
+   "stake": 1.33,
+   "status": "pending",
+   "placed": "2026-12-21",
+   "line_open": 1.87,
+   "cote_close": null,
+   "clv": null,
+   "pl": 0
   }
  ],
- "next_id": 4
+ "next_id": 6
 }
